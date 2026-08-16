@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>dev.agentmemory</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/spidey/.local/share/mise/installs/node/24.14.1/bin/agentmemory</string>
+		<string>--tools</string>
+		<string>core</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>CI</key>
+		<string>1</string>
+		<key>EMBEDDING_PROVIDER</key>
+		<string>local</string>
+		<key>AGENTMEMORY_TOOLS</key>
+		<string>core</string>
+		<key>AGENTMEMORY_SUPPRESS_COST_WARNING</key>
+		<string>1</string>
+		<key>PATH</key>
+		<string>/Users/spidey/.local/share/mise/installs/node/24.14.1/bin:/usr/local/bin:/usr/bin:/bin</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/Users/spidey/.agentmemory/launchd.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/spidey/.agentmemory/launchd.err.log</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/spidey/.agentmemory</string>
+</dict>
+</plist>

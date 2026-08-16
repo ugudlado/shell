@@ -42,3 +42,6 @@ tools/mcp-registry.yaml
 
 icon.svg
 src/hooksmith/.map.json
+
+# Agentmemory eval run output (scratch — tasks.yaml itself is curated and tracked)
+agentmemory/eval/runs/

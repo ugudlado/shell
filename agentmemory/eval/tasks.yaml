@@ -1,0 +1,287 @@
+# Gold queries for memory eval — per-repo sets. Gitignored; grows over time.
+# hit = any expect term appears in top-5 result blobs (case-insensitive).
+backlog:
+  - q: task details blocked toggle shadcn
+    expect: [blocked, toggle, shadcn]
+  - q: database schema migrations kysely
+    expect: [migration, kysely, schema]
+  - q: MCP task_next claim ready task
+    expect: [task_next, mcp, claim]
+  - q: AGENTS.md CLAUDE.md symlink instructions
+    expect: [agents.md, claude.md]
+  - q: clipboard copy toast settings
+    expect: [clipboard, copy]
+  - q: EVAL-PROBE-2026-08-09-backlog-memory-matrix
+    expect: [eval-probe, matrix]
+  # semantic paraphrase (keyword-weak)
+  - q: why was the blocked dropdown removed from task detail
+    expect: [blocked, toggle]
+  - q: how do agents claim the next ticket
+    expect: [task_next]
+  - q: where do project agent instructions live
+    expect: [agents.md]
+  - q: copy button failed silently on settings page
+    expect: [clipboard]
+buzz:
+  - q: charter pointer dispatch persona prompts
+    expect: [charter, persona]
+  - q: agent import auth_tag NIP-OA removal
+    expect: [auth_tag]
+  - q: managed agents harness cursor runtime
+    expect: [cursor, harness]
+  - q: channel metadata event kind number
+    expect: ["39000"]
+  - q: why do relay queries return 403 without kinds
+    expect: [p-gate, kinds]
+  # semantic paraphrase
+  - q: how do orchestrator personas receive their step instructions
+    expect: [charter]
+  - q: what happened when we cloned agent definitions
+    expect: [duplicate, clone]
+orchestrator:
+  - q: Redis RunStore archive idempotent existence check
+    expect: [idempotent, archive, RedisRunStore]
+  - q: await_input options schema-name stripping bug
+    expect: [schema-name, stripping, await_input]
+  - q: Redis made mandatory no file-store fallback
+    expect: [mandatory, fallback, Redis]
+  - q: Phase 5 standardized await_input numbered options
+    expect: [numbered, options, Phase 5]
+  - q: input validation moved from engine to steps pack convention
+    expect: [pack convention, SKILL.md, input validation]
+  - q: option routing integrated into dispatch loop deterministic
+    expect: [dispatch loop, option routing, deterministic]
+  - q: archive runs in Redis instead of deleting
+    expect: [archive, TTL, Redis]
+  # semantic paraphrase (keyword-weak)
+  - q: how does the workflow engine recover when a step's upstream artifact goes missing mid-run
+    expect: [reset_to, missing-inputs, backtracking]
+  - q: why did we stop persisting orchestrator state to git commits
+    expect: [Redis, RunStore, durability]
+review:
+  - q: rebrand local-code-review extension to Resolvr HL-177
+    expect: [Resolvr, HL-177, rebrand]
+  - q: VS Code extension package size reduction vscodeignore
+    expect: [vscodeignore, package, KB]
+  - q: monorepo flattening single-package VS Code extension
+    expect: [flattening, monorepo, single-package]
+  - q: session storage moved from global config to workspace-local
+    expect: [workspace-local, .review/sessions, global config]
+  - q: threads UI moved to Source Control sidebar
+    expect: [Source Control, sidebar, threads]
+  - q: universal AGENTS.md plus CLAUDE.md overlay instead of platform skill files
+    expect: [AGENTS.md, CLAUDE.md, overlay]
+  - q: VSCode serverless extension design eliminate HTTP server
+    expect: [serverless, HTTP server, filesystem]
+  # semantic paraphrase (keyword-weak)
+  - q: what new name did the team pick for the code review extension
+    expect: [Resolvr]
+  - q: why does clicking a thread open the diff view instead of the source file
+    expect: [diff view, thread]
+shell:
+  - q: extracted agents and skills to standalone orchestrator repository
+    expect: [orchestrator, agents, skills, extracted]
+  - q: ORCHESTRATOR_HOME environment variable shell configuration
+    expect: [ORCHESTRATOR_HOME, environment variable]
+  - q: removed src/spec directory migrated to orchestrator
+    expect: [src/spec, migrated, orchestrator]
+  - q: rtk skill token savings dev tools proxy
+    expect: [rtk, token, proxy]
+  - q: hardcoded username paths shell dotfiles portability
+    expect: [hardcoded, HOME, portability]
+  - q: Mac 12GB RAM MLX coding model recommendations
+    expect: [MLX, 12GB, Qwen]
+  - q: starship prompt removed from zsh configuration
+    expect: [starship, zsh]
+  # semantic paraphrase (keyword-weak)
+  - q: where do Claude agent and skill definitions live now instead of the dotfiles repo
+    expect: [orchestrator, agents, skills]
+  - q: is this Mac's memory big enough to run a local coding LLM well
+    expect: [MLX, RAM, GB]
+cross:
+  - q: how do we sync persona prompts between buzz and prompt-packs repos
+    expect: [sync-persona-prompts, persona, prompt]
+  - q: which projects use launchd for background jobs
+    expect: [launchd, service]
+  - q: relationship between shell repo and orchestrator repo for agents and skills
+    expect: [orchestrator, shell, agents, skills]
+  - q: Redis used for durable state instead of git commits
+    expect: [Redis, RunStore, durability]
+  - q: base agent role definitions shared across repos prompt-packs
+    expect: [prompt-packs, roles, architect]
+  - q: VS Code extension rebrand from local-code-review to Resolvr
+    expect: [Resolvr, local-code-review]
+  # semantic paraphrase (keyword-weak)
+  - q: what's the canonical source of truth for agent personas across the ecosystem
+    expect: [orchestrator, prompt-packs]
+  - q: which repo used to hold shared workflow schemas templates and steps before migrating
+    expect: [src/spec, orchestrator]
+backlog-codex:
+  # only 3 grounding sessions in codex corpus for backlog — no extension, kept minimal
+  - q: portless defaults to port 1355 leetspeak for less no-sudo
+    expect: ["1355", leetspeak, sudo]
+  - q: why does the local dev proxy default to a weird non-standard port instead of 80 or 443
+    expect: ["1355", sudo]
+buzz-codex:
+  - q: Codex risk approval sidecar risk_level user_authorization outcome allow rationale
+    expect: [risk_level, user_authorization, outcome]
+  - q: read-only Tailscale self-status SSH diagnostic VPS no mutation
+    expect: [Tailscale, SSH, read-only]
+  - q: docs/features/agent-marketplace worktree branch creation approval
+    expect: [agent-marketplace, worktree]
+  - q: workflows/feature.yaml repository roster orchestration skill docs
+    expect: [feature.yaml, roster, orchestration]
+  - q: bubblesort algoviz mockup layout designs pseudocode complexity panels
+    expect: [bubble sort, algoviz, pseudocode]
+  # semantic paraphrase (keyword-weak)
+  - q: how does the approval sidecar decide whether to allow a risky agent action
+    expect: [risk_level, outcome, rationale]
+orchestrator-codex:
+  - q: openspec agent agnostic workflow schemas pipelines phases steps
+    expect: [openspec, pipelines, phases]
+  - q: developer agent Backlog.md lane mapping To Do In Progress In Review QA Review Done
+    expect: [Backlog.md, In Progress, In Review]
+  - q: club seed-state.sh into workflow-init state.yaml plan.yaml next_step
+    expect: [seed-state.sh, workflow-init, plan.yaml]
+  - q: autopilot SKILL.md invalid YAML mapping values not allowed line 6 column 54
+    expect: [autopilot, SKILL.md, invalid YAML]
+  - q: ideate skill next three best ideas error-recovery-contract-step
+    expect: [ideate, error-recovery-contract-step]
+  - q: spec-first stateful orchestrator workflow spec/project.yaml AGENTS.md
+    expect: [spec/project.yaml, spec-first, AGENTS.md]
+  # semantic paraphrase (keyword-weak)
+  - q: how should the developer agent move a ticket through status lanes automatically
+    expect: [In Progress, In Review, Backlog.md]
+  - q: why did a skill fail to load due to a YAML formatting mistake
+    expect: [invalid YAML, SKILL.md]
+review-codex:
+  - q: rename app from template to review local review UI plugin feedback
+    expect: [template, review, plugin]
+  - q: PAL MCP code reviewer severity Critical High Medium Low
+    expect: [PAL MCP, code reviewer, severity]
+  - q: getGitState process-wide cache per-request repoRoot override leak
+    expect: [getGitState, repoRoot, cache]
+  - q: sidebar-view-toggle spec review TreeView.reveal persisted context keys
+    expect: [sidebar-view-toggle, TreeView.reveal]
+  - q: diff panel webview CSP no inline styles from JS double-delivery race
+    expect: [CSP, webview, double-delivery]
+  - q: workspace-feature-loading lastActive stored as name not unique key
+    expect: [lastActive, workspace-feature-loading]
+  # semantic paraphrase (keyword-weak)
+  - q: why does a route read the wrong repository's git state after adding per-repo overrides
+    expect: [getGitState, repoRoot]
+  - q: what was this VS Code extension called before it was renamed
+    expect: [template, review]
+shell-codex:
+  - q: remove feature-tdd feature-ntdd feature-rapid quickfix aliases keep flags
+    expect: [feature-tdd, feature-ntdd, quickfix]
+pinion-codex:
+  # only 2 grounding sessions in codex corpus for pinion — no extension, kept minimal
+  - q: Jwt__Issuer Jwt__Audience staging production appsettings pinion
+    expect: [Jwt__Issuer, Jwt__Audience, pinion]
+  - q: how should JWT issuer and audience be set differently between staging and prod environments
+    expect: [Jwt__Issuer, Jwt__Audience]
+algoviz-codex:
+  # only 1 grounding session in codex corpus for algoviz — no extension, kept minimal
+  - q: bubblesort algoviz mockup layout designs pseudocode complexity panels
+    expect: [bubble sort, algoviz, pseudocode]
+prompt-optimizer-codex:
+  - q: dspy prompt optimizer developer role rubric metrics bank scenarios pack
+    expect: [dspy, rubric, scenarios]
+  - q: optimize.py wraps CLI harness as DSPy BaseLM GEPA candidate judge reflection
+    expect: [BaseLM, GEPA, optimize.py]
+  - q: models.yaml alias resolver copied from orchestrator config subprocess tool rename
+    expect: [models.yaml, alias, tool]
+  - q: packs/developer/pack.yaml manifest prompt metric scenarios train dev holdout
+    expect: [pack.yaml, scenarios, holdout]
+  - q: timestamped run id format sorts chronologically in runs folder
+    expect: [timestamp, run id, runs]
+  - q: scope DSPy optimizer to developer role only defer other roles
+    expect: [developer role, defer, DSPy]
+  # semantic paraphrase (keyword-weak)
+  - q: how do the train dev and holdout scenario splits differ for the optimizer
+    expect: [train, dev, holdout]
+  - q: why did we rename the subprocess field to tool in the model routing config
+    expect: [subprocess, tool, models.yaml]
+prompt-optimizer-cursor:
+  - q: judge rubric root_cause_evidence diagnosis_discipline scores expect_hits
+    expect: [root_cause_evidence, diagnosis_discipline, expect_hits]
+  - q: gate_discipline finding_actionability judge score json notes
+    expect: [gate_discipline, finding_actionability]
+  - q: artifact_contract task_executability verify typecheck placeholder file paths
+    expect: [artifact_contract, task_executability]
+  - q: verification_evidence gate_integrity git diff main byte-identical check
+    expect: [verification_evidence, gate_integrity]
+  - q: Explorer diagnose role no full patch in discovery.md file:line invariant
+    expect: [discovery.md, "file:line", invariant]
+  - q: architect instruction halt on unverified boundaries grep repo before RED tasks
+    expect: [halt, unverified boundaries, RED tasks]
+  # semantic paraphrase (keyword-weak)
+  - q: what fields does the GEPA judge score output include besides the numeric scores
+    expect: [expect_hits, notes]
+  - q: why shouldn't the diagnose role include a ready-made patch in its findings
+    expect: [discovery.md, "file:line"]
+orchestrator-cursor:
+  - q: n8n redis podman postgres AI agent nodes orchestrator workflow spike
+    expect: [n8n, podman, orchestrator]
+  - q: await_input reset_to ticket id text schema instead of change id
+    expect: [reset_to, await_input, ticket]
+  - q: T-8 delete complete_phase.py and its test verify commit
+    expect: [complete_phase.py, T-8]
+  - q: orc-108 RED Bats test preview-route worktree non-worktree resolver
+    expect: [orc-108, Bats, preview-route]
+  - q: orc-118 six tasks tasks.yaml feature branch phase-gate verification
+    expect: [orc-118, phase-gate]
+  - q: orc-514 readiness-layer regression tests T-1
+    expect: [orc-514, readiness-layer]
+  - q: step_context.task payload id title files verify single-task implementation
+    expect: [step_context.task, single-task]
+  # semantic paraphrase (keyword-weak)
+  - q: how is a single orchestrator task implemented in isolation with strict file scoping
+    expect: [step_context.task, single-task]
+  - q: what workflow spike explored running AI agent nodes with n8n and podman
+    expect: [n8n, podman]
+backlog-cursor:
+  - q: sidebar projects nav design system tab toggle FAB new task mockup kaneo
+    expect: [kaneo, FAB, sidebar]
+  - q: how do we redesign the backlog sidebar and task list to match a new mockup
+    expect: [sidebar, mockup, kaneo]
+  - q: Board.tsx shadcn Phase 1 migration component API
+    expect: [Board.tsx, shadcn, Phase 1]
+  - q: migrate tests to simplified test-utils API delete obsolete symlink test
+    expect: [test-utils, symlink test]
+  - q: bkg-423 parser serializer regression tests T-1
+    expect: [bkg-423, parser, serializer]
+  - q: implement-tasks workflow shell probe design.md tasks.yaml dependency order
+    expect: [shell probe, design.md, dependency order]
+  # semantic paraphrase (keyword-weak)
+  - q: why was a batch migration script needed to update test files to a new API
+    expect: [test-utils, migration script]
+  - q: what pre-flight check runs before an agent starts implementing pending tasks
+    expect: [shell probe, tasks.yaml]
+pinion-cursor:
+  # only ~6 grounding sessions across pinion-client/pinion-backend in cursor corpus — no extension, kept minimal
+  - q: AuthContext useEffect sessionStorage logout pattern review
+    expect: [AuthContext, useEffect, sessionStorage]
+  - q: connection strings appsettings local gitignored README azure
+    expect: [connectionstring, appsettings, azure]
+buzz-cursor:
+  # only 3 grounding sessions in cursor corpus for buzz — no extension, kept minimal
+  - q: import buzz workflows as agents each prompt becomes its own agent learning scenarios
+    expect: [sidecar, prompt optimizer, scenarios]
+  - q: what's the plan for running orchestrator workflows as teammate agents inside buzz chat
+    expect: [orchestrator, agents, workflow]
+# Control set: MUST score 0 on both systems. Any hit = grader regression.
+negative:
+  - q: quantum entanglement decoherence experiment
+    expect: [quantum, decoherence]
+  - q: COBOL mainframe JCL abend troubleshooting
+    expect: [COBOL, JCL, abend]
+  - q: zanzibar spanner tuple global consistency
+    expect: [zanzibar, spanner]
+  - q: sourdough starter hydration baking schedule
+    expect: [sourdough, baking]
+  - q: himalayan trekking permit annapurna circuit
+    expect: [annapurna, trekking]
+  - q: formula one pit stop tyre degradation strategy
+    expect: [tyre, "pit stop"]
