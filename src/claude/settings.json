@@ -30,7 +30,11 @@
       "Read(~/.config/hooksmith/**)",
       "Edit(~/.config/linear/**)",
       "Write(~/.config/linear/**)",
-      "Read(~/.config/linear/**)"
+      "Read(~/.config/linear/**)",
+      "Edit(~/.config/backlog/**)",
+      "Write(~/.config/backlog/**)",
+      "Read(~/.config/backlog/**)",
+      "mcp__pencil"
     ],
     "deny": []
   },
@@ -59,10 +63,11 @@
     "plugin-dev@claude-plugins-official": true,
     "typescript-lsp@claude-plugins-official": true,
     "playground@claude-plugins-official": true,
-    "claude-mem@thedotmack": true,
+    "claude-mem@thedotmack": false,
     "lens@ugudlado": true,
-    "hooksmith@ugudlado": true,
-    "mcp-apps@mcp-apps": true
+    "hooksmith@ugudlado": false,
+    "mcp-apps@mcp-apps": true,
+    "context-mode@context-mode": true
   },
   "extraKnownMarketplaces": {
     "thedotmack": {
@@ -92,14 +97,18 @@
       "~/.config/spec",
       "~/.config/hooksmith",
       "~/.config/linear",
+      "~/.config/backlog",
       "~/.claude/logs",
       "~/code/feature_worktrees"
     ]
   },
   "alwaysThinkingEnabled": false,
   "effortLevel": "medium",
-  "voiceEnabled": false,
+  "advisorModel": "opus",
   "autoDreamEnabled": true,
+  "agentPushNotifEnabled": true,
+  "skipAutoPermissionPrompt": true,
+  "voiceEnabled": false,
   "feedbackSurveyState": {
     "lastShownTime": 1753960201591
   }
