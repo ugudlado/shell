@@ -45,3 +45,6 @@ src/hooksmith/.map.json
 
 # Agentmemory eval run output (scratch — tasks.yaml itself is curated and tracked)
 agentmemory/eval/runs/
+.agents/skills/
+.claude/settings.local.json
+.claude/skills/find-skills
