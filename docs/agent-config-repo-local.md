@@ -65,7 +65,10 @@ Skills breakdown after: claude.ai sync 3.4k (14), built-in 2.2k (14), agentmemor
 - [ ] Load the mod: `claude --plugin-dir ~/code/llm-payload`, then `/payload`. Watch the overhead bar and live feed over a real task.
 - [x] Verify agentmemory still works in a repo (hooks, `/recall`, MCP tools).
 - [x] Commit the repos and delete the generator.
-- [ ] Decide gaps 1–3.
+- [x] Gaps 1–3 decided (2026-10-04):
+  1. claude.ai-synced skills: accepted as-is.
+  2. `~/.claude/agents` (19): deleted; the matching skills replace them. Backup: `~/.claude-backup-2026-10-04/agents/`.
+  3. `~/.agents/skills`: custom skills live in `~/code/skills` (`ugudlado/skills`, private) and are installed per repo with `npx skills add ugudlado/skills -s <name> -a claude-code -a codex -a cursor -y`. Base: explorer, designer, developer, code-reviewer, design-reviewer, scratchpad, commit-group. Design repos: ux-*, loop-design. blog: substack, humanizer. orchestrator/workflows/buzz: orchestrate, workflow-creator. vault: research/teaching/vault/goal skills. algoviz: ideator. wordsmith: portless. Global `~/.agents/skills` + `.skill-lock.json` moved to `~/.claude-backup-2026-10-04/agents-global/`.
 - [x] Move the llm-payload mod into a repo: `~/code/llm-payload` (local git, no remote).
 
 ## Rollback
