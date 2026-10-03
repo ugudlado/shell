@@ -47,6 +47,18 @@
         "id": "15",
         "type": "git-changes",
         "color": "yellow"
+      },
+      {
+        "id": "1c3e0bbf-6e05-40bd-b1d9-1ce96366d24f",
+        "type": "separator"
+      },
+      {
+        "id": "9c4bc1b0-4c23-4d45-ad64-e7c3d75296b6",
+        "type": "custom-command",
+        "commandPath": "~/code/shell/src/claude/statusline-scratchpad.py",
+        "timeout": 1500,
+        "color": "cyan",
+        "maxWidth": 70
       }
     ],
     [
@@ -81,7 +93,7 @@
   "powerline": {
     "enabled": false,
     "separators": [
-      ""
+      "\ue0b0"
     ],
     "separatorInvertBackground": [
       false
