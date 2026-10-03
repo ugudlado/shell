@@ -345,7 +345,6 @@ configure_claude_code() {
 
     # Symlink individual config files
     local files=(
-        "CLAUDE.md"
         "RTK.md"
         "settings.json"
     )

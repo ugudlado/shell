@@ -16,4 +16,4 @@
 
 ## Handoff
 
-When the human uses **Claude Code** elsewhere, they rely on `~/.claude/CLAUDE.md` and workflow skills under `src/claude/skills/`. Skills are portable markdown — read the SKILL.md files directly in Cursor to follow the same workflow phases.
+When the human uses **Claude Code** elsewhere, they rely on each repo's `AGENTS.md` and workflow skills under `src/claude/skills/`. Skills are portable markdown — read the SKILL.md files directly in Cursor to follow the same workflow phases.

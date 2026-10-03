@@ -95,7 +95,7 @@ This repository uses a **[GitAgent](https://github.com/open-gitagent/gitagent)-s
 | `skills/README.md`                   | Notes; canonical skills now live in `~/code/orchestrator/skills/`     |
 | `tools/`                             | Optional MCP registry example + `scripts/generate-mcp-config.sh` stub |
 
-**Dual source:** Claude Code still uses **`src/claude/CLAUDE.md`** → `~/.claude/CLAUDE.md`. That file is **not** auto-linked from `AGENTS.md`; keep policies in sync manually when they should match.
+**Agent rules are repo-local:** there is no global `~/.claude/CLAUDE.md`. Each repo declares its rules in its own `AGENTS.md` (Claude Code reads it natively); see `docs/agent-config-repo-local.md`.
 
 ### Cursor user rules (`~/.cursor/rules`)
 
@@ -117,7 +117,6 @@ On current Cursor builds, **Agent (chat)** often loads rules from that directory
 
 | Source                          | Target                         | Type                                                                                     |
 | ------------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------- |
-| `src/claude/CLAUDE.md`          | `~/.claude/CLAUDE.md`          | File                                                                                     |
 | `src/claude/RTK.md`             | `~/.claude/RTK.md`             | File                                                                                     |
 | `src/claude/settings.json`      | `~/.claude/settings.json`      | File                                                                                     |
 | `src/claude/hookify.*.local.md` | `~/.claude/hookify.*.local.md` | Files                                                                                    |
