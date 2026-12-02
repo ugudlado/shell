@@ -9,7 +9,7 @@ shell is the owner's dotfiles and developer-tooling repo: cross-platform (macOS 
 | Lint | none (no linter; shell syntax is checked by `make validate`) |
 | Types | none |
 | Tests | `make validate` (symlink health, `.zshrc` / `.bashrc` syntax) and `make doctor` (tools and system health); `make dry-run` previews stow changes, `make diff` compares repo and home |
-| Build | none. Hooksmith rules: run `hooksmith build` after editing `src/hooksmith/rules/` |
+| Build | none |
 | Dev | `make setup` (first install), `make deploy` (backup conflicts and stow), `make restow`, `make help` for the rest |
 
 ## Read before you change
@@ -23,7 +23,7 @@ shell is the owner's dotfiles and developer-tooling repo: cross-platform (macOS 
 
 - **There is no CI and no automated test suite.** Verify with `make validate`, `make doctor` and `make dry-run` (and `zsh -n` / `bash -n` on scripts you touch) before you push or merge, and paste the output in the PR.
 - **Stow vs Claude boundary:** `src/home/` is stowed 1:1 into `$HOME`; Claude Code config lives in `src/claude/` and is symlinked into `~/.claude/` by `configure_claude_code()`, never stowed. Hooksmith config (`src/hooksmith/`) links to `~/.config/hooksmith/`, `src/linear/config.yaml` to `~/.config/linear/`.
-- **Live links:** `~/.claude/settings.json` and `~/.config/hooksmith/rules/*.yaml` are symlinks into this repo, so editing them edits the repo (it shows in `git diff`), and changes affect the running machine at once. `ccstatusline` widgets live in `src/home/.config/ccstatusline/settings.json`, but its `statusLine` command is in `src/claude/settings.json`.
+- **Live links:** `~/.claude/settings.json` is a symlink into this repo, so editing it edits the repo (it shows in `git diff`), and changes affect the running machine at once. `ccstatusline` widgets live in `src/home/.config/ccstatusline/settings.json`, but its `statusLine` command is in `src/claude/settings.json`.
 - **Agent rules are repo-local:** there is no global `~/.claude/CLAUDE.md`; each repo's `AGENTS.md` is the one instruction file.
 - **Spec work:** under `spec/`, schemas, step YAML and templates are the contract; don't skip phases or gates without a human decision. Update `state.yaml` after each step. Re-read `package.json` after any `pnpm add`.
 - Minimal diffs; no secrets or host-specific paths in committed files.

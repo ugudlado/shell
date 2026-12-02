@@ -15,3 +15,5 @@ Decisions about shell's tooling and checks, the upkeep log, and gaps that are kn
 - Leftovers of retired tooling: the `agentmemory/` scripts and launchd plists, the `agentmemory@agentmemory` plugin in `.claude/settings.json`, the `.claude/profiles` file and the `cc-profile:claude` mention in `.cursor/rules/dotfiles-gitagent.mdc`. `RULES.md` and `agent.yaml` still say CLAUDE.md is a pointer.
 - `skills/README.md`, `agent.yaml` and `README.md` still point at `~/code/orchestrator/skills/` and `src/claude/skills/`, but `src/claude/skills/` now holds only `rtk`.
 - Linux setup (`scripts/setup-linux.sh`) is not verified here; only macOS was seen in use.
+- `hooksmith build` does not exist: Hooksmith 3.0.3 has eval, init, doctor, list, convert and pack. `RULES.md` and `spec/project.yaml` still tell people to run it. How `src/hooksmith/` should reach Hooksmith is unresolved.
+- The claim that `~/.config/hooksmith/rules/*.yaml` are symlinks into this repo is false: that directory holds `.map.json` and `packs/`, and Hooksmith reads `hooks/`. `RULES.md` and `spec/project.yaml` still say it; the old text was dropped from `AGENTS.md` and `docs/architecture.md`.
