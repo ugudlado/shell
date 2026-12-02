@@ -1,47 +1,82 @@
 {
-  "version": 1,
   "skills": {
     "code-reviewer": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
-      "skillPath": "roles/code-reviewer/SKILL.md",
-      "computedHash": "6f9bfc54af04efc2519251326a08bda0d240eb1f7345d0eeac3ad53321d1dd30"
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "41229dd0312ba4c948c2b912052e0564fa37c051801f1a30a0af0897a808614e",
+      "skillPath": "code-reviewer/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     },
     "commit-group": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
+      "commit": "305d72320dc5ce9ea385876a88d772f21e3b837f",
+      "computedHash": "d5fad01cd25fbf72365ef4659f57f8afb4236e3611235a69a690840b4f1d06f0",
       "skillPath": "utils/commit-group/SKILL.md",
-      "computedHash": "8ac97519d95e2b92feed5187349ce990bd956158595ce985434faa3f103512d6"
+      "source": "ugudlado/skills",
+      "sourceType": "github"
     },
     "design-reviewer": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
-      "skillPath": "roles/design-reviewer/SKILL.md",
-      "computedHash": "f5eae9ed99d7cd4597b51e7735bcc33f06e44d85e3d875b8b0c592ffdcaffba3"
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "1a56ef50d7fded2b61e7adfdf686d115456231c1575ae0f34f4fa5fd1f81b970",
+      "skillPath": "design-reviewer/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     },
     "designer": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
-      "skillPath": "roles/designer/SKILL.md",
-      "computedHash": "bd69b8d5f44e0ff07a5571347d316cc241d9da1cbfd111908c76d20aae55104d"
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "863d9d5cb77fab12fe7f57e88928c83f8c09b4689a07988fb2203627dce06154",
+      "skillPath": "designer/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
+    },
+    "develop": {
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "0a84951f46bb2bafe4370f74aea7745e27a08c19622066fc520a0ad427bb919e",
+      "skillPath": "develop/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     },
     "developer": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
-      "skillPath": "roles/developer/SKILL.md",
-      "computedHash": "5264e03b1560c998318a3da1637af768ef2902f62470ff968047f24391b0b3c0"
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "41d9bb733907ec5fdf345188299f509bf9f52b599568313f293b0359130ee929",
+      "skillPath": "developer/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     },
     "explorer": {
-      "source": "ugudlado/skills",
-      "sourceType": "github",
-      "skillPath": "roles/explorer/SKILL.md",
-      "computedHash": "e2a7f126b48ff22b05376becdbe87dd470a2ce425be5bae1bea1b8be1ae16bad"
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "19847035f55d27797e042d42bec5db6f9d2d79e47e8288846c9ba924726c826a",
+      "skillPath": "explorer/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     },
     "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
+      "commit": "e097e34892e30a76539f93a228a84a321321c2f7",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
       "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf"
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "learner": {
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "e82616801c20eaddf07a4724cf6474628d610e62ce56ccb3b4014226a718e59f",
+      "skillPath": "learner/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
+    },
+    "project-setup": {
+      "commit": "399515559a690983f165b11827db126a80444bf6",
+      "computedHash": "e1f3c43ca2a866c2c0f2507f90ceb85394be4801836845a13b0e690b27c3cf01",
+      "skillPath": "skills/project-setup/SKILL.md",
+      "source": "ugudlado/hawkeye",
+      "sourceType": "github"
+    },
+    "qa-tester": {
+      "commit": "17bf5db18599fa8d2e2fc51b57ab9337ab3a63d6",
+      "computedHash": "e8a3ee8222da7a8efbb5d66db986035bd3fd95a5f8da70fb37bc70c4f22b7db3",
+      "skillPath": "qa-tester/SKILL.md",
+      "source": "ugudlado/agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

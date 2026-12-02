@@ -54,3 +54,12 @@ agentmemory/eval/runs/
 .claude/skills/code-reviewer
 .claude/skills/design-reviewer
 .claude/skills/commit-group
+
+# Agent worktrees and scratch files
+.tmp/
+
+# Skills installed with npx skills (restore after a clone or in a new worktree: npx -y skills@1.10.0 install -a claude-code codex -y)
+.claude/skills/develop
+.claude/skills/qa-tester
+.claude/skills/learner
+.claude/skills/project-setup
